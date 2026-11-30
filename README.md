@@ -1,4 +1,4 @@
 # 2xMac
 
-<img src=1024.png width=33%>
+<img src=1024.png width=25%>
 
