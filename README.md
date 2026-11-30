@@ -1,4 +1,4 @@
 # 2xMac
 
-<img src=1024.png width=20%>
+<img src=2xMac_icon.png width=20%>
 
